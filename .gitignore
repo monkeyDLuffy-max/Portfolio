@@ -1,0 +1,23 @@
+# Fichiers de sauvegarde
+*.backup
+*_backup.*
+index_backup.html
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
